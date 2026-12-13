@@ -1,0 +1,18 @@
+# Pebble build output
+build/
+*.pbw
+.lock-waf*
+
+# Dependencies
+node_modules/
+
+# Secrets / environment
+.env
+.env.*
+
+# OS / editor files
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
