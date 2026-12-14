@@ -1,1 +1,45 @@
-{"author":"Jason","dependencies":{},"keywords":["pebble-app"],"name":"bus-r-watchface","pebble":{"capabilities":["configurable"],"displayName":"Bus R","enableMultiJS":true,"messageKeys":["TrafficOffset"],"resources":{"media":[{"characterRegex":"[0-9:]","file":"fonts/LiberationSans-Bold.ttf","name":"FONT_COUNTDOWN_56","type":"font"}]},"sdkVersion":"3","targetPlatforms":["emery"],"uuid":"b7026dda-116e-4fda-9415-ff5984535b80","watchapp":{"watchface":true}},"private":true,"version":"1.1.0"}
+{
+  "author": "Jason",
+  "dependencies": {},
+  "keywords": [
+    "pebble-app"
+  ],
+  "name": "bus-r-watchface",
+  "pebble": {
+    "capabilities": [
+      "configurable"
+    ],
+    "displayName": "Bus R",
+    "enableMultiJS": true,
+    "messageKeys": [
+      "TrafficOffset"
+    ],
+    "resources": {
+      "media": [
+        {
+          "characterRegex": "[0-9:]",
+          "file": "fonts/LiberationSans-Bold.ttf",
+          "name": "FONT_COUNTDOWN_56",
+          "type": "font"
+        },
+        {
+          "file": "images/menu-icon.png",
+          "menuIcon": true,
+          "name": "IMAGE_MENU_ICON",
+          "type": "bitmap"
+        }
+      ]
+    },
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "emery"
+    ],
+    "uuid": "b7026dda-116e-4fda-9415-ff5984535b80",
+    "watchapp": {
+      "watchface": true
+    }
+  },
+  "private": true,
+  "version": "1.1.1",
+  "versionLabel": "1.1.1"
+}

@@ -126,3 +126,8 @@ in this repository (binary file). Liberation Sans is a free font;
 download LiberationSans-Bold.ttf from the Liberation Fonts project
 (github.com/liberationfonts/liberation-fonts) and place it at that
 path before building. Screenshots are also kept local only.
+
+Menu icon PNGs (`resources/images/menu-icon.png`,
+`menu-icon-large.png`) are binary and stay local under text-only
+GitHub snapshot pushes, like the font and screenshots. v1.1.1 adds
+the yellow school-bus menu icon; no face changes.
